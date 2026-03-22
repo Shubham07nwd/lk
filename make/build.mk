@@ -82,6 +82,7 @@ $(BUILDDIR)/include_paths.txt: $(OUTELF)
 	@$(MKDIR)
 	$(info generating $@)
 	$(NOECHO)echo $(subst -I,,$(sort $(GLOBAL_INCLUDES))) | tr ' ' '\n' > $@
+#build_command
 
 #include arch/$(ARCH)/compile.mk
 
